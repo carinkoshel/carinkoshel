@@ -1,10 +1,9 @@
 # Carin Koshel
 
-**Data & Analytics Specialist | BI · Data Quality · Governance**
+**Data & Analytics Specialist | BI · Data Quality 
+Based in Prague. I work across data analytics, business intelligence, and data management. I care most about whether the numbers can be trusted: checking the data first, making assumptions explicit, and keeping associations apart from causes. I focus on turning complex datasets into reliable, actionable insights through structured analysis, transparent methodologies, and an understanding of the business context.
 
-Based in Prague. I work across data analytics, business intelligence and data management. I care most about whether the numbers can be trusted: checking the data first, making assumptions explicit, and keeping associations apart from causes. I focus on turning complex datasets into reliable, actionable insights through structured analysis, transparent methodologies and an understanding of the business context.
-
-I work with SQL and Power BI and use modern AI tools to support problem-solving, explore approaches and improve analytical workflows, while maintaining independent validation, reproducibility and clear documentation.
+I work with SQL and Power BI and use modern AI tools to support problem-solving, explore approaches, and improve analytical workflows, while maintaining independent validation, reproducibility, and clear documentation.
 
 ## Background
 

@@ -1,27 +1,33 @@
 # Carin Koshel
 
-Data analyst in Prague. I work with SQL, Python and Power BI, and I care most about whether the numbers can be trusted: checking the data first, stating assumptions, and keeping associations apart from causes.
+**Data & Analytics Specialist | BI · Data Quality · Governance**
 
-**Background**
-- Data validation and document processing at CETIN a.s. (part-time): data management and digitisation of construction and FTTH network documentation
-- Master's in Applied Informatics (Information Management), Prague University of Economics and Business (VŠE)
-- Bachelor's in Communications, Multimedia and Electronics, Czech Technical University (ČVUT FEL)
-- Microsoft Certified: Power BI Data Analyst Associate · Azure Fundamentals · Google AI Essentials
-- Czechitas data analytics course
+Based in Prague. I work across data analytics, business intelligence and data management. I care most about whether the numbers can be trusted: checking the data first, making assumptions explicit, and keeping associations apart from causes. I focus on turning complex datasets into reliable, actionable insights through structured analysis, transparent methodologies and an understanding of the business context.
+
+I work with SQL and Power BI and use modern AI tools to support problem-solving, explore approaches and improve analytical workflows, while maintaining independent validation, reproducibility and clear documentation.
+
+## Background
+
+- Data validation and document processing at CETIN a.s.: data management and digitisation of construction and FTTH network documentation.
+- MSc in Information Management, Prague University of Economics and Business (VŠE).
+- BSc in Communications, Multimedia and Electronics, Czech Technical University (ČVUT FEL).
+- Microsoft Certified: Power BI Data Analyst Associate · Azure Fundamentals · Google AI Essentials.
+
+## Courses & Professional Development
+
+- Czechitas: Data Analytics.
+- DobroData: Data Analytics Mentoring Programme.
 
 ## Projects
 
-| Project | Question | Tools | Status |
+| Project | Focus | Tools | Status |
 |---|---|---|---|
-| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Why did a 174-store retail chain's revenue fall between 2010 and 2021, and which stores should management review first? | SQL (SQLite), Python, Power Query, DAX, Excel, HTML | Analysis complete; Power BI report designed, not yet built |
+| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritising management attention. | SQL, Python, Power Query, DAX, Excel | Analysis complete. Power BI report in development. |
 
 ## Skills
 
-- **SQL:** data profiling, quality checks, star-schema transformation, analytical queries
-- **Python:** pandas, reproducible pipelines, automated tests in CI
-- **Power BI:** data modelling, DAX, Power Query, row-level security design
-- **Data quality:** validation rules, issue logs, documentation of assumptions and limitations
-
-## Languages
-
-Russian (native) · Czech (C1) · English (C1) · Turkish (intermediate) · Belarusian
+- **Data Analytics:** Data exploration, profiling, analytical queries, business performance analysis.
+- **Business Intelligence:** Power BI, data modelling, DAX, Power Query, RLS design.
+- **Data Quality & Governance:** Validation rules, data documentation, issue tracking, assumptions and limitations.
+- **SQL:** Data profiling, validation, analytical queries, star-schema transformations.
+- **AI-assisted Workflows:** AI-supported problem-solving, code development, testing, documentation and workflow improvement, with independent validation of outputs.

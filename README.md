@@ -22,7 +22,7 @@ I work with SQL and Power BI and use modern AI tools to support problem-solving,
 
 | Project | Focus | Tools | Status |
 |---|---|---|---|
-| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritizing management attention. | SQL, Python, Power Query, DAX, Excel | Analysis complete. Power BI report in development. |
+| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritizing management attention. | SQL, Python, Power Query, DAX, Excel | Analysis complete. Power BI report proposed, not built. |
 
 ## Skills
 

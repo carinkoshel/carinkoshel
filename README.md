@@ -11,7 +11,8 @@ I work with SQL and Power BI and use modern AI tools to support problem-solving,
 - Data validation and document processing at CETIN a.s.: data management and digitization of construction and FTTH network documentation.
 - MSc in Information Management, Prague University of Economics and Business (VŠE).
 - BSc in Communications, Multimedia and Electronics, Czech Technical University (ČVUT FEL).
-- Microsoft Certified: Power BI Data Analyst Associate · Azure Fundamentals · Google AI Essentials.
+- Microsoft Certified: Power BI Data Analyst Associate · Azure Fundamentals.
+- Google AI Essentials.
 
 ## Courses & Professional Development
 
@@ -23,12 +24,12 @@ I work with SQL and Power BI and use modern AI tools to support problem-solving,
 | Project | Focus | Tools | Status |
 |---|---|---|---|
 | [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritizing management attention. | SQL, Power Query, DAX, Excel | Analysis complete. Power BI report proposed, not built. |
-| [Cryptocurrency Attitudes & Market Research](https://github.com/carinkoshel/crypto-survey-cryptocurrency-attitudes) | Re-analysis of a 1,360-respondent survey on cryptocurrency attitudes: checked the original study's hypothesis tests, extended the analysis into unused survey sections and framed the results as a go-to-market study. | Statistics, survey data | Core findings complete; a few survey sections deliberately out of scope. |
+| [Cryptocurrency Attitudes Survey](https://github.com/carinkoshel/crypto-survey-cryptocurrency-attitudes) | Re-analysis of a 2019 survey of 1,360 respondents: who should a crypto platform target first? Tested four hypotheses (two original, two added) and turned the results into recommendations. | Excel, statistics | Complete. |
 
 ## Skills
 
 - **Data Analytics:** Data exploration, profiling, analytical queries, business performance analysis.
-- **Business Intelligence:** Power BI, data modeling, DAX, Power Query, RLS design.
+- **Business Intelligence:** Power BI, data modeling, DAX, Power Query.
 - **Data Quality & Governance:** Validation rules, data documentation, issue tracking, assumptions and limitations.
 - **Statistics:** Hypothesis testing (t-test, chi-square, correlation), survey data analysis.
 - **SQL:** Data profiling, validation, analytical queries, star-schema transformations.

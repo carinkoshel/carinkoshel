@@ -23,7 +23,7 @@ I work with SQL and Power BI and use modern AI tools to support problem-solving,
 
 | Project | Focus | Tools | Status |
 |---|---|---|---|
-| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritizing management attention. | SQL, Power Query, DAX, Excel | Analysis complete. Power BI report proposed, not built. |
+| [Retail Sales Performance Analysis](https://github.com/carinkoshel/retail-sales-performance-analysis) | Investigating revenue decline across a 174-store retail chain (2010–2021), identifying performance drivers and prioritizing management attention. | SQL, Power Query, DAX, Excel | Analysis and HTML dashboard complete. Power BI monitoring is a proposal, not built. |
 | [Cryptocurrency Attitudes Survey](https://github.com/carinkoshel/crypto-survey-cryptocurrency-attitudes) | Re-analysis of a 2019 survey of 1,360 respondents: who should a crypto platform target first? Tested four hypotheses (two original, two added) and turned the results into recommendations. | Excel, statistics | Complete. |
 
 ## Skills
